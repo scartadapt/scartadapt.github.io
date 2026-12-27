@@ -287,7 +287,24 @@ const RU_EN = {
     "Чтобы вы могли наглядно сравнить сухой машинный перевод с живой актерской игрой, наша команда готова бесплатно сделать тестовый 60-секундный дубляж любого вашего ролика.": "So you can clearly compare dry machine translation with live acting, our team is ready to make a free 60-second test dub of any of your videos.",
     "Будете ли вы или ваши менеджеры готовы послушать бесплатное демо?": "Would you or your managers be ready to listen to a free demo?",
     "С уважением,": "Best regards,",
-    "Команда Scart Adapt": "The Scart Adapt team"
+    "Команда Scart Adapt": "The Scart Adapt team",
+
+    // YouTube comparison
+    "Живой дубляж против ИИ-озвучки": "Live dubbing vs AI voice-over",
+    "Три канала одного блогера: оригинал, актёрский дубляж и ИИ-озвучка.": "Three channels of one blogger: the original, actor dubbing and AI voice-over.",
+    "Оригинал": "Original",
+    "Оригинал на английском": "Original in English",
+    "Канал JudeLow — 2,59 млн подписчиков": "JudeLow channel — 2.59M subscribers",
+    "3–9,8 млн просмотров": "3–9.8M views",
+    "Живой актёрский дубляж": "Live actor dubbing",
+    "Актёрский дубляж": "Actor dubbing",
+    "Канал JudeLowRussia — 485 тыс. подписчиков": "JudeLowRussia channel — 485K subscribers",
+    "1,4–3,2 млн просмотров": "1.4–3.2M views",
+    "ИИ-озвучка": "AI voice-over",
+    "Канал JudeLow На Русском! — 18,5 тыс. подписчиков": "JudeLow in Russian! channel — 18.5K subscribers",
+    "8,9–46 тыс. просмотров": "8.9–46K views",
+    "Живой дубляж смотрят в десятки раз больше": "People watch live dubbing tens of times more",
+    "На канале с актёрским дубляжом — от 1,4 до 3,2 млн просмотров на ролик. У ИИ-озвучки — от 8,9 до 46 тыс. Зрители дослушивают живые голоса и закрывают роботов.": "On the actor-dubbed channel, a video gets 1.4 to 3.2 million views. AI voice-over gets 8.9 to 46 thousand. Viewers listen to live voices to the end and close the robots."
 };
 
 const langBtn = document.querySelector('[data-lang-toggle]');
