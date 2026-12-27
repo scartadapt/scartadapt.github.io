@@ -1,1 +1,0 @@
-# scartadapt.github.io
